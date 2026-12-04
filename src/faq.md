@@ -1,6 +1,7 @@
 ---
 layout: layouts/page.njk
 title: Frequently Asked Questions
+pageTitlePrefix: Life Change Institute -
 headerBgImage: /assets/img/hdfaq.jpg
 headerBgColor: rgba(135, 206, 235, 0.6)
 headerClass: site-header

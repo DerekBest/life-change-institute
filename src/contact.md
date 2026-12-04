@@ -1,6 +1,7 @@
 ---
 layout: layouts/page.njk
 title: Contact Us
+pageTitlePrefix: Life Change Institute -
 headerBgImage: /assets/img/contact-us.jpg
 headerBgColor: rgba(135, 206, 235, 0.6)
 headerClass: site-header--contact-img

@@ -1,6 +1,7 @@
 ---
 layout: layouts/page.njk
 title: Individual and Couples Therapy
+pageTitlePrefix: Life Change Institute -
 headerBgImage: /assets/img/tfi.jpg
 showSideNav: false
 ---
