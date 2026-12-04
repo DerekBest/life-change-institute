@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "*.njk": "nunjucks"
+  },
+  "[nunjucks]": {
+    "editor.formatOnSave": false
+  }
+}

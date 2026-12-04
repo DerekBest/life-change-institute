@@ -1,0 +1,66 @@
+{% set pageLabel = title %}
+{% if pageLabels and pageLabels[page.url] %}
+  {% set pageLabel = pageLabels[page.url] %}
+{% endif %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{{ pageTitlePrefix or "" }}{{ pageLabel or "Site Title" }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Primary Metadata -->
+    <meta
+      name="description"
+      content="The Life Change Institute can help you overcome obstacles and achieve your goals. Contact our team today for more information on how we can help you."
+    />
+    <meta name="keywords" content="coaching, personal coaching, professional coaching, personal growth, professional growth, high-functioning anxiety, anxiety management, goal setting, self-discovery, empowerment, overcoming obstacles, success, resilience, self-improvement" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Shannon Enright-Smith" />
+    <link rel="canonical" href="https://www.life-change-institute.com{{ page.url }}" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.life-change-institute.com{{ page.url }}" />
+    <meta property="og:title" content="Life Change Institute" />
+    <meta
+      property="og:description"
+      content="The Life Change Institute can help you overcome obstacles and achieve your goals. Contact our team today for more information on how we can help you."
+    />
+    <meta property="og:image" content="/assets/img/og-image.png" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="twitter:domain" content="life-change-institute.com" />
+    <meta property="twitter:url" content="https://www.life-change-institute.com{{ page.url }}" />
+    <meta name="twitter:title" content="Life Change Institute" />
+    <meta
+      name="twitter:description"
+      content="The Life Change Institute can help you overcome obstacles and achieve your goals. Contact our team today for more information on how we can help you."
+    />
+    <meta name="twitter:image" content="/assets/img/og-image.png" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+
+    <!-- Icons & Assets -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/icon.png" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+    <link rel="stylesheet" href="/assets/scss/main.css?v=1.0.0" />
+    <script>
+    WebFont.load({
+      google: {
+        families: ["Poppins:300,400,500,600,700"],
+      },
+    });
+  </script>
+    
+  </head>
+  <body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+    {% include "partials/header.njk" %} {{ content | safe }} {% include
+    "partials/footer.njk" %}
+  </body>
+</html>

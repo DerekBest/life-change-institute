@@ -1,0 +1,48 @@
+@use "../abstracts/variables" as *;
+
+@mixin section-padding {
+  padding: 2rem 0;
+}
+@mixin header-bg($image-variable: "header-bg-image", $fallback: none) {
+  background-color: var(--header-bg-color, #{$color-bg-header});
+  background-image: var(--#{$image-variable}, #{$fallback});
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-blend-mode: hard-light;
+  &--contact-img {
+    background-position: 10% 50px;
+  }
+  &--coaching-img {
+    background-position: 60% center;
+  }
+  &--faq-img {
+    background-position: 30% 50px;
+  }
+}
+@mixin forms-border-radius {
+  border-radius: $border-radius-medium;
+}
+@mixin btn-border-radius {
+  border-radius: $border-radius-medium;
+}
+@mixin btn-solid {
+  justify-self: start;
+  border: 1px solid $black;
+  border-radius: $border-radius-medium;
+  background: $steel-blue;
+  color: $white;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.9rem 1.5rem;
+  cursor: pointer;
+  transition: $transition-medium;
+  &:hover {
+    background: $black;
+    border-color: $black;
+    transform: translateY(-2px);
+  }
+}

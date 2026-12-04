@@ -1,0 +1,62 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as mx;
+
+body.home-page {
+  background-color: rgba(135, 206, 235, 0.6);
+  background-blend-mode: hard-light;
+  background-image: url("/assets/img/jumping-woman.jpg");
+  background-repeat: no-repeat;
+  background-position: center 60px;
+  background-size: contain;
+  @media (min-width: $breakpoint-md) {
+    background-position: center top;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+}
+
+.home-page-wrapper {
+  width: 100%;
+  max-width: $wrapper-max-width;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.panel-featured {
+  &--default,
+  &--transparent,
+  &--color-1 {
+    @include mx.section-padding;
+  }
+  &--default {
+    background-color: $white;
+  }
+  &--transparent {
+    background-color: rgba(255, 255, 255, 0.8);
+  }
+  &--color-bl-trans {
+    background-color: rgba(214, 224, 226, 0.9);
+  }
+}
+
+.services-bg {
+  background: radial-gradient(
+    circle,
+    rgba(170, 122, 62, 1) 0%,
+    rgba(163, 78, 66, 1) 70%,
+    rgba(109, 63, 44, 1) 100%
+  );
+  text-shadow: 0 2px 2px rgba(0, 0, 0, 0.4);
+  color: $white;
+  h2,
+  h3 {
+    color: $white;
+  }
+  @include mx.section-padding;
+}
+
+.service-copy {
+  &--reverse {
+    order: -1;
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "layout": "layouts/page.njk",
+  "headerClass": "site-header",
+  "sideNavTitle": "About Us",
+  "headerBgImage": "/assets/img/headerab.jpg",
+  "headerBgImageSm": "/assets/img/headerab-sm.jpg",
+  "headerBgColor": "rgba(135, 206, 235, 0.6)",
+  "pageTitlePrefix": "Life Change Institute - ",
+  "pageLabels": {
+    "/about/": "About Us",
+    "/about/team/shannon-enright-smith/": "Shannon Enright-Smith",
+    "/about/team/kasey-best/": "Kasey Best",
+    "/about/team/gloria-blea-johnson/": "Gloria Blea-Johnson",
+    "/about/team/tamara-bibo/": "Tamara Bibo",
+    "/about/team/will-kits/": "Will Kitts",
+    "/about/team/terrell-anyiabe/": "Terrell Anyiabe"
+  },
+  "sideNavItems": [
+    { "label": "About Us", "url": "/about/" },
+    {
+      "label": "Shannon Enright-Smith",
+      "url": "/about/team/shannon-enright-smith/"
+    },
+    { "label": "Kasey Best", "url": "/about/team/kasey-best/" },
+    {
+      "label": "Gloria Blea-Johnson",
+      "url": "/about/team/gloria-blea-johnson/"
+    },
+    { "label": "Tamara Bibo", "url": "/about/team/tamara-bibo/" },
+    { "label": "Will Kitts", "url": "/about/team/will-kitts/" },
+    { "label": "Terrell Anyiabe", "url": "/about/team/terrell-anyiabe/" }
+  ]
+}

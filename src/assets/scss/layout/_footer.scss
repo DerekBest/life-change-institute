@@ -1,0 +1,74 @@
+@use "../abstracts/variables" as *;
+
+.site-footer {
+  width: 100%;
+  background: linear-gradient($dark, #333);
+  padding: 4rem 2rem;
+}
+
+.footer-nav {
+  grid-column: 1 / span 12;
+  color: $white;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-attachment: fixed;
+  background-blend-mode: multiply;
+  background-position: center bottom;
+  a {
+    color: $white;
+    text-decoration: none;
+    transition: $transition-fast;
+    &:hover {
+      color: $sky-blue;
+    }
+  }
+  ul {
+    margin: 0 0 2rem;
+    padding: 0;
+    list-style-type: none;
+    &.footer--columns {
+      li {
+        margin: 0;
+        font-size: 1.1rem;
+        ul {
+          margin-top: 10px;
+          li {
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+          }
+        }
+      }
+      @media (min-width: $breakpoint-md) {
+        display: flex;
+        gap: 60px;
+      }
+    }
+    &.footer--links {
+      display: flex;
+      align-items: center;
+      margin-top: 40px;
+      li {
+        font-size: 0.9em;
+        margin: 0 20px 0 0;
+        &.social-links {
+          &::before {
+            content: "|";
+            margin: 0 20px 0 0;
+          }
+        }
+      }
+    }
+  }
+  p {
+    font-size: 0.8em;
+    &:last-child {
+      margin-top: 3em;
+    }
+  }
+  .footer-divider {
+    padding: 2rem 0 1rem;
+    margin: 2rem 0 0;
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}

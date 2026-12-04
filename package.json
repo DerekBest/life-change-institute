@@ -1,0 +1,19 @@
+{
+  "name": "Life Change Institute",
+  "version": "1.0.0",
+  "description": "Counseling and Coaching - helping individuals, couples, and professionals perform at their highest level",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx @11ty/eleventy",
+    "start": "npx @11ty/eleventy --serve",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.6",
+    "prettier-plugin-jinja-template": "^2.2.0",
+    "sass": "^1.108.2"
+  }
+}

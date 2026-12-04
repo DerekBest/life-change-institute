@@ -1,0 +1,71 @@
+// Colors
+/* template colors */
+//$color-bg-header: #fff;
+$color-bg-header: rgba(135, 206, 235, 0.6);
+$color-bg-sidebar: #f8fafc;
+$color-border: #e2e8f0;
+$color-text-main: #222222;
+$color-text-heading: #0f172a;
+$color-text-light: #ffffff;
+$color-text-muted: #cbd5e1;
+/* Site colors */
+$light-blue: #add8e6;
+$sky-blue: #87ceeb;
+$steel-blue: #4682b4;
+$royal-blue: #4169e1;
+$dodger-blue: #1e90ff;
+$deep-sky-blue: #00bfff;
+$medium-blue: #0000cd;
+$navy: #000080;
+$ocean-depths: #34626c;
+$frosted-dew: #d6e0e2;
+$brown: #4e2e1e;
+$white: #fff;
+$white-light: #fafafa;
+$white-medium: #e9e9e9;
+$white-transparent: rgba(255, 255, 255, 0.6);
+$black: #000;
+$black-transparent: rgba(0, 0, 0, 0.9);
+$dark: #212121;
+$yellow: #e9e57e;
+$grey-dark: #555;
+$grey-medium: #727272;
+$grey-light: #ccc;
+$facebook-blue: #3c589b;
+$twitter-blue: #1da1f3;
+$youtube-red: #e11d2c;
+$flickr-pink: #fe0084;
+$flickr-blue: #246cd8;
+$instagram-purple: #a435b5;
+$rss-orange: #ff7b0a;
+$linked-in-blue: #0077b5;
+
+// Typography
+$font-family-base:
+  "Poppins",
+  Arial,
+  system-ui,
+  -apple-system,
+  sans-serif;
+$font-awesome-kit: "Font Awesome Kit";
+$font-awesome: "Font Awesome 7 Free";
+$font-awesome-brands: "Font Awesome 7 Brands";
+$theme-descriptive-content-margin: 0 auto 2rem auto;
+
+// Effects
+$box-shadow-small: 0 2px 6px 0 rgba(0, 0, 0, 0.2);
+$box-shadow-full: 0 0 4px 2px rgba(0, 0, 0, 0.2);
+$transition-slow: all 500ms ease;
+$transition-medium: all 250ms ease;
+$transition-fast: all 150ms ease;
+
+// Borders
+$border-radius-small: 5px;
+$border-radius-medium: 10px;
+$border-radius-large: 20px;
+
+// Layout Dimensions
+$wrapper-max-width: 1400px;
+$sidebar-width: 300px;
+$breakpoint-md: 769px;
+$breakpoint-lg: 1400px;

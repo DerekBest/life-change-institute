@@ -1,0 +1,77 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as mx;
+
+.contact-form {
+  display: grid;
+  gap: 1.5rem;
+  padding: 3rem 0;
+  @media (min-width: $breakpoint-md) {
+    max-width: 700px;
+  }
+  label {
+    color: $dark;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    span {
+      color: red;
+    }
+  }
+  textarea {
+    min-height: 180px;
+    resize: vertical;
+  }
+  input,
+  textarea {
+    width: 100%;
+    background: $white;
+    border: 1px solid $grey-light;
+    padding: 0.9rem 1rem;
+    color: $dark;
+    font-size: 1rem;
+    line-height: 1.5;
+    transition: $transition-medium;
+    @include mx.forms-border-radius;
+
+    &::placeholder {
+      color: $grey-light;
+    }
+
+    &:focus-visible {
+      border: 1px solid $dark;
+      box-shadow: 0 0 3px 2px rgba(0, 0, 0, 0.4);
+      background: $white-light;
+    }
+  }
+}
+
+.form-group {
+  display: grid;
+  gap: 0.6rem;
+  @media (min-width: $breakpoint-md) {
+    &--alt-width {
+      width: 75%;
+    }
+    &--phone {
+      width: 300px;
+    }
+  }
+}
+
+.form-status {
+  min-height: 1.25rem;
+  margin: 0;
+  color: $dark;
+  font-size: 0.95rem;
+}
+
+.form-help {
+  margin: 0;
+  color: $grey-medium;
+  font-size: 0.85rem;
+}
+
+.form-submit-btn {
+  @include mx.btn-solid;
+}

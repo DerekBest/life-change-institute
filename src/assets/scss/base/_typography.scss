@@ -1,0 +1,81 @@
+@use "../abstracts/variables" as *;
+
+body {
+  font-size: 1rem;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  margin-block: 0 0.75em;
+  line-height: 1.2;
+}
+
+:where(h2, h3) {
+  color: $ocean-depths;
+}
+
+:where(h1, h2) {
+  font-weight: 300;
+}
+
+:where(h1) {
+  font-size: clamp(2.25rem, 1.6rem + 3vw, 3.25rem);
+}
+
+:where(h2) {
+  font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.25rem);
+}
+
+:where(h3, h4) {
+  font-weight: 500;
+}
+
+:where(h3) {
+  font-size: clamp(1.375rem, 1.2rem + 0.9vw, 1.75rem);
+  font-weight: 400;
+}
+
+:where(h4) {
+  font-size: 1.45rem;
+}
+
+:where(h5) {
+  font-size: 1.125rem;
+}
+
+:where(h6) {
+  font-size: 1rem;
+}
+
+:where(p) {
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1rem);
+}
+
+:where(p, ul, ol, blockquote, pre, table) {
+  margin-block: 0 1em;
+}
+
+:where(ul, ol) {
+  padding-inline-start: 1.25em;
+}
+
+:where(li + li) {
+  margin-block-start: 0.35em;
+}
+
+:where(h1, h2, h3, h4, h5, h6, p, ul, ol, blockquote, pre, table):last-child {
+  margin-block-end: 0;
+}
+
+:where(figcaption) {
+  margin-block-start: 0.5em;
+}
+
+:where(small) {
+  font-size: 0.875em;
+}
+
+hr {
+  margin-block: 2em;
+  border: 0;
+  border-top: 1px solid currentColor;
+}

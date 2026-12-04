@@ -1,0 +1,18 @@
+@use "../abstracts/variables" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family-base;
+  line-height: 1.6;
+  color: $color-text-main;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

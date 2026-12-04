@@ -1,0 +1,26 @@
+{% if showSideNav and sideNavItems %}
+<aside class="side-nav-container" aria-label="Section Navigation">
+  <nav class="side-nav">
+    <ul>
+      {% for item in sideNavItems %} {% set isActive = (page.url == item.url) %}
+      <li>
+        <a
+          href="{{ item.url }}"
+          {%
+          if
+          isActive
+          %}
+          aria-current="page"
+          class="is-active"
+          {%
+          endif
+          %}
+        >
+          {{ item.label }}
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </nav>
+</aside>
+{% endif %}

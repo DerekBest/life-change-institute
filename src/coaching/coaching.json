@@ -1,0 +1,24 @@
+{
+  "layout": "layouts/page.njk",
+  "sideNavTitle": "Coaching Services",
+  "headerBgColor": "rgba(135, 206, 235, 0.6)",
+  "headerClass": "site-header",
+  "headerBgImage": "/assets/img/bcoaching-1.jpg",
+  "headerBgImageSm": "/assets/img/hdfaq-sm.jpg",
+  "pageTitlePrefix": "Life Change Institute - ",
+  "pageLabels": {
+    "/coaching/pro-coaching/": "Professional and Leadership Coaching",
+    "/coaching/personal-coaching/": "Personal and Relationship Coaching"
+  },
+  "sideNavItems": [
+    { "label": "Coaching Services" },
+    {
+      "label": "Professional and Leadership Coaching",
+      "url": "/coaching/pro-coaching/"
+    },
+    {
+      "label": "Personal and Relationship Coaching",
+      "url": "/coaching/personal-coaching/"
+    }
+  ]
+}

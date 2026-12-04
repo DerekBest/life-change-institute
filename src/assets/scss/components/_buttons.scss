@@ -1,0 +1,42 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as mx;
+
+button {
+  margin: 0;
+  padding: 0;
+  border: none;
+  border-radius: 50px;
+  background: none;
+  font-weight: 400;
+
+  &.btn {
+    &--default {
+      width: 100%;
+      color: $white;
+      background-color: $deep-sky-blue;
+      transition: $transition-medium;
+      a {
+        padding: 10px 40px;
+        font-size: 1.15rem;
+      }
+      &:hover {
+        box-shadow: 0 0 10px 2px rgba(0, 0, 0, 0.3);
+        background-color: $steel-blue;
+      }
+      @media (min-width: $breakpoint-md) {
+        width: auto;
+      }
+    }
+  }
+  &.form-submit-button {
+    padding: 10px 40px;
+    font-size: 1.15rem;
+    cursor: pointer;
+  }
+  a {
+    text-decoration: none;
+    display: inline-block;
+    color: $white;
+    border-radius: 50px;
+  }
+}

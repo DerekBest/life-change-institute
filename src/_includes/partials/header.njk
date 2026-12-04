@@ -1,0 +1,36 @@
+{% set headerStyles = "" %}
+{% if headerBgColor %}
+  {% set headerStyles = headerStyles + "--header-bg-color: " + headerBgColor + ";" %}
+{% endif %}
+{% if headerBgImage %}
+  {% set headerStyles = headerStyles + "--header-bg-image: url('" + headerBgImage + "');" %}
+{% endif %}
+{% set isCoachingPage = page.url == "/coaching/pro-coaching/" or page.url == "/coaching/personal-coaching/" %}
+
+<header class="site-header {{ headerClass }}"{% if headerStyles %} style="{{ headerStyles }}"{% endif %}>
+  <nav class="nav--top" aria-label="Primary Navigation">
+    <div class="logo"><a href="/"><img src="/assets/img/logo-stacked.png" class="site-logo" alt="Life Change Institute"></a></div>
+        <ul class="menu" id="menu">
+            <li class="home-link"><a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>Home</a></li>
+            <li><a href="/about/" {% if page.url == "/about/" %}aria-current="page"{% endif %}>About Us</a></li>
+            <li><a href="/therapy/" {% if page.url == "/therapy/" %}aria-current="page"{% endif %}>Therapy Services</a></li>
+            <li class="menu--drop-down{% if isCoachingPage %} is-active{% endif %}"><a href="javascript:;">Coaching Services <span class="symbol">+</span></a>
+                <ul class="menu--sub-menu">
+                    <li><a href="/coaching/pro-coaching/" {% if page.url == "/coaching/pro-coaching/" %}aria-current="page"{% endif %}>Professional &amp; Leadership Coaching</a></li>
+                    <li><a href="/coaching/personal-coaching/" {% if page.url == "/coaching/personal-coaching/" %}aria-current="page"{% endif %}>Personal &amp; Relationship Coaching</a></li>
+                </ul>
+            </li>
+            <li><a href="/faq/" {% if page.url == "/faq/" %}aria-current="page"{% endif %}>FAQs</a></li>
+            <li><a href="/contact/" {% if page.url == "/contact/" %}aria-current="page"{% endif %}>Contact Us</a></li>
+        </ul>
+        <div class="burger-menu" id="burger-menu">&#9776;</div>
+    </nav>
+  <div class="hero-content">
+    <div class="hero-content--inner">
+      <h1>{{ pageLabel or title or "Page Title" }}</h1>
+      {% if subtitle %}
+        <p>{{ subtitle }}</p>
+      {% endif %}
+    </div>
+  </div>
+</header>
