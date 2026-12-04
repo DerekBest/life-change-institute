@@ -42,6 +42,7 @@
     <meta name="twitter:image" content="/assets/img/og-image.png" />
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.0.0/jquery.min.js"></script>
+    <script src="/assets/js/site.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
 
     <!-- Icons & Assets -->
@@ -57,7 +58,6 @@
       },
     });
   </script>
-    
   </head>
   <body>
     
@@ -183,82 +183,43 @@
 
 </div>
  <footer class="site-footer">
-  <nav class="footer-nav" aria-label="Footer Navigation">
-    <ul class="footer--columns">
-      <li>
-        Coaching Services
-        <ul>
-          <li><a href="#">Professional &amp; Leadership Coaching</a></li>
-          <li><a href="#">Personal &amp; Relationship Coaching</a></li>
-        </ul>
-      </li>
-      <li><a href="#">Therapy Services</a></li>
-    </ul>
+  <div class="page-wrapper page-wrapper--single">
+    <nav class="footer-nav" aria-label="Footer Navigation">
+      <ul class="footer--columns">
+        <li>
+          Coaching Services
+          <ul>
+            <li><a href="#">Professional &amp; Leadership Coaching</a></li>
+            <li><a href="#">Personal &amp; Relationship Coaching</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Therapy Services</a></li>
+      </ul>
 
-    <ul class="footer--links">
-      <li><a href="/">Home</a></li>
-      <li><a href="#">About Us</a></li>
-      <li><a href="#">FAQs</a></li>
-      <li><a href="#">Contact Us</a></li>
-    </ul>
+      <ul class="footer--links">
+        <li><a href="/">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
 
-    <p class="footer-divider">
-      7410 Montgomery Blvd NE, Suite 202<br />
-      Albuquerque, NM<br />
-      87112
-    </p>
+      <p class="footer-divider">
+        7410 Montgomery Blvd NE, Suite 202<br />
+        Albuquerque, NM<br />
+        87112
+      </p>
 
-    <p style="font-size: 1.3rem">
-      <a href="tel:+15052805860">(505) 280-5860</a>
-    </p>
+      <p style="font-size: 1.3rem">
+        <a href="tel:+15052805860">(505) 280-5860</a>
+      </p>
 
-    <p>
-      &copy; 2026 Life Change Institute &bull;
-      <a href="https://derekbest.design" target="_blank">Website Design</a>
-    </p>
-  </nav>
+      <p>
+        &copy; 2026 Life Change Institute &bull;
+        <a href="https://derekbest.design" target="_blank">Website Design</a>
+      </p>
+    </nav>
+  </div>
 </footer>
-<script>
-  $(document).ready(function () {
-    $(".menu--drop-down > a").on("click", function (e) {
-      e.preventDefault();
-      var $subMenu = $(this).next(".menu--sub-menu");
-      var $symbol = $(this).find(".symbol");
-
-      if ($subMenu.hasClass("open")) {
-        $subMenu.removeClass("open");
-        $symbol.text("+");
-      } else {
-        $(".menu--sub-menu").removeClass("open");
-        $(".symbol").text("+");
-        $subMenu.addClass("open");
-        $symbol.text("-");
-      }
-    });
-  });
-</script>
-<script>
-  window.addEventListener("scroll", function () {
-    var header = document.querySelector(".nav--top");
-    //var heroContent = document.querySelector(".hero-content--inner");
-    var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-
-    if (scrollTop > 0) {
-      header.classList.add("sticky");
-      //heroContent.classList.add("sticky-push");
-    } else {
-      header.classList.remove("sticky");
-      //heroContent.classList.remove("sticky-push");
-    }
-  });
-
-  const burgerMenu = document.getElementById("burger-menu");
-  const menu = document.getElementById("menu");
-
-  burgerMenu.addEventListener("click", () => {
-    menu.classList.toggle("show");
-  });
-</script>
 
   </body>
 </html>

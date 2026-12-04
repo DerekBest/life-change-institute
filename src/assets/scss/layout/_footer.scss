@@ -3,7 +3,7 @@
 .site-footer {
   width: 100%;
   background: linear-gradient($dark, #333);
-  padding: 4rem 2rem;
+  padding: 4rem 0;
 }
 
 .footer-nav {
@@ -66,7 +66,7 @@
     }
   }
   .footer-divider {
-    padding: 2rem 0 1rem;
+    padding: 4rem 0 1rem;
     margin: 2rem 0 0;
     width: 100%;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
