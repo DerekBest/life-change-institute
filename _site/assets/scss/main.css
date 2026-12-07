@@ -848,6 +848,9 @@ body.home-page {
   padding: 2rem 0;
 }
 
+.service-copy {
+  padding: 0 0 2rem;
+}
 .service-copy--reverse {
   order: -1;
 }
