@@ -9,11 +9,11 @@
   flex: 1;
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2.5rem;
 
   @media (min-width: $breakpoint-md) {
     grid-template-columns: minmax(0, 1fr) $sidebar-width;
     align-items: start;
+    gap: 2.5rem;
 
     &--single {
       grid-template-columns: 1fr;
